@@ -9,7 +9,7 @@ function ReviewPage() {
   const [copied, setCopied] = useState(false);
   const [showQR, setShowQR] = useState(false);
 
-  const reviewUrl = "https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID";
+  const reviewUrl = "https://search.google.com/local/writereview?placeid=ChIJc-wq1nbLWTkR6DW5-N9HEio";
 
   const generateReview = async () => {
     if (!input.trim()) return;
